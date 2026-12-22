@@ -69,7 +69,7 @@ Catatan: data di mockup berupa placeholder dalam kurung siku, misalnya `[Name]`,
 
 ## 4. Navigasi
 
-- Bottom nav 4 tab: Home, Memories, Wishlist, Chat. Tinggi 72 dp ditambah safe area bawah Android.
+- Bottom nav 5 tab: Home, Memories, Wishlist, Chat, Plans. Tinggi 72 dp ditambah safe area bawah Android.
 - Love Notes, Our Plans, Important Days, dan Profile dibuka dari shortcut di Home. Halaman ini memakai tombol kembali, dan bottom nav tampil tanpa tab aktif.
 - Layar Chat penuh tanpa bottom nav (input bar menggantikannya). Detail memori juga penuh layar.
 - Form tambah (Add memory, Add wishlist, Add plan, Add important day, Write a note) berupa bottom sheet. Dialog logout berupa dialog di tengah layar.
