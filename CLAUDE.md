@@ -36,10 +36,20 @@ Before starting any development task, read and follow:
 1. PROJECT_CONTEXT.md
 2. TECHNICAL_GUIDE.md
 3. CLAUDE.md
+4. DESIGN.md
 
 These documents define the approved product requirements and technical direction.
 
 Do not independently change established decisions.
+
+If documents disagree, use this priority order:
+
+- Product scope, privacy, and security: PROJECT_CONTEXT.md.
+- Visual design and UI behavior: the mockup first, then DESIGN.md.
+- Architecture and technology: TECHNICAL_GUIDE.md.
+- Working rules for Claude: CLAUDE.md.
+
+Report every conflict. Do not resolve it silently.
 
 If documentation conflicts with the existing codebase, identify the conflict and explain it.
 
