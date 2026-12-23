@@ -1,28 +1,46 @@
+import { Heart } from "lucide-react-native";
 import { StyleSheet, Text, View } from "react-native";
+import { SafeAreaView } from "react-native-safe-area-context";
 
-export default function TempScreen() {
+import { colors, radius, size, space, typography } from "@/constants/theme";
+
+// TEMP (Stage 2A): layar uji font, warna, dan ikon. Dibuang di Stage 3.
+export default function FontCheckScreen() {
   return (
-    <View style={styles.container}>
-      <Text style={styles.title}>Our Little World</Text>
-      <Text style={styles.note}>Stage 1 — layar sementara</Text>
-    </View>
+    <SafeAreaView style={styles.container}>
+      <Heart size={32} color={colors.heading} strokeWidth={size.iconStroke} />
+      <Text style={typography.hero}>Our Little World</Text>
+      <Text style={typography.h2}>Memories</Text>
+      <Text style={typography.body}>
+        DM Sans regular: A little world made for two.
+      </Text>
+      <Text style={typography.label}>DM Sans medium: Email</Text>
+      <Text style={typography.quote}>
+        Playfair italic: I kept your smile in my pocket.
+      </Text>
+      <View style={styles.button}>
+        <Text style={styles.buttonText}>Login</Text>
+      </View>
+    </SafeAreaView>
   );
 }
 
 const styles = StyleSheet.create({
   container: {
     flex: 1,
+    backgroundColor: colors.background,
+    padding: space.xl,
+    gap: space.lg,
+  },
+  button: {
+    height: size.buttonHeight,
+    borderRadius: radius.pill,
+    backgroundColor: colors.primary,
     alignItems: "center",
     justifyContent: "center",
-    backgroundColor: "#F8F1EA",
   },
-  title: {
-    fontSize: 28,
-    color: "#875968",
-  },
-  note: {
-    marginTop: 8,
-    fontSize: 14,
-    color: "#55464A",
+  buttonText: {
+    ...typography.button,
+    color: colors.onPrimary,
   },
 });
